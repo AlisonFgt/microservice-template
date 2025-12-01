@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Alison Alves",
+  "classifications": [ "Microservice", "Clean Architecture", "BSF" ],
+  "identity": "BSF.Microservice.Template",
+  "name": "BSF Microservice Template",
+  "shortName": "bsf-svc",
+  "sourceName": "ProjectTemplate",
+  "preferNameDirectory": false
+}
